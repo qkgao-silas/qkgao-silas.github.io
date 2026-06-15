@@ -1,0 +1,4 @@
+Place the final CV at:
+resume/Qingkuo_Gao_CV.pdf
+
+Then enable the CV button in index.html as described in README.md.
